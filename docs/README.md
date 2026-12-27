@@ -30,6 +30,7 @@ API Wildberries и Ozon
 Описание структуры PostgreSQL, таблиц
 и аналитических витрин.
 - [PosthreSQL Database Connection] (database_connection.md)
+- [Database Scheme] (database_scheme.md)
 
 ## 5. Architecture
 
